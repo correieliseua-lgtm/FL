@@ -297,3 +297,20 @@ a{color:inherit}
     left: clamp(24px, 3.2vw, 56px);
   }
 }
+
+
+/* Documentos institucionais em janela modal */
+.footer-legal{display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-wrap:wrap}
+.footer-legal a{color:inherit;text-decoration:none;font-size:12px;line-height:1.6;opacity:.88}
+.footer-legal a:hover{opacity:1;text-decoration:underline}
+.footer-legal a+a:before{content:"·";display:inline-block;margin-right:9px;opacity:.6}
+.legal-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px}
+.legal-modal.is-open{display:flex}
+.legal-modal__backdrop{position:absolute;inset:0;background:rgba(4,12,21,.78);backdrop-filter:blur(3px)}
+.legal-modal__panel{position:relative;display:flex;flex-direction:column;width:min(100%,980px);height:min(88vh,900px);background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+.legal-modal__bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 20px;background:#111E2D;color:#fff}
+.legal-modal__title{font:700 14px Manrope,sans-serif}
+.legal-modal__close{width:36px;height:36px;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:transparent;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.legal-modal__frame{width:100%;height:100%;flex:1;border:0;background:#fff}
+body.legal-modal-open{overflow:hidden}
+@media(max-width:620px){.legal-modal{padding:10px}.legal-modal__panel{height:94vh;border-radius:5px}.legal-modal__bar{padding:11px 14px}.footer-legal{justify-content:flex-start}}
