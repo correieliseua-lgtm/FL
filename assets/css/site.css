@@ -314,3 +314,12 @@ a{color:inherit}
 .legal-modal__frame{width:100%;height:100%;flex:1;border:0;background:#fff}
 body.legal-modal-open{overflow:hidden}
 @media(max-width:620px){.legal-modal{padding:10px}.legal-modal__panel{height:94vh;border-radius:5px}.legal-modal__bar{padding:11px 14px}.footer-legal{justify-content:flex-start}}
+
+
+/* Rodapé: links legais visíveis em todos os tamanhos de ecrã */
+.footer-bottom{align-items:center;flex-wrap:wrap}
+.footer-bottom>.footer-legal{display:flex!important;visibility:visible;align-items:center;justify-content:flex-end;gap:8px 10px;flex-wrap:wrap;min-width:0}
+.footer-bottom>.footer-legal a{display:inline-block!important;color:#C7D0D8!important;font-size:11px!important;line-height:1.7;text-decoration:none!important;white-space:nowrap}
+.footer-bottom>.footer-legal a:hover{color:#fff!important;text-decoration:underline!important}
+.footer-bottom>.footer-legal a+a:before{content:"·";display:inline-block;margin-right:10px;color:#8F9DA8}
+@media(max-width:620px){.footer-bottom{align-items:flex-start;flex-direction:column;gap:12px}.footer-bottom>.footer-legal{justify-content:flex-start}}
