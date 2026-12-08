@@ -329,3 +329,7 @@ body.legal-modal-open{overflow:hidden}
 .site-header{background:rgba(17,30,45,.68);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 8px 24px rgba(5,15,25,.10)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.site-header{background:rgba(17,30,45,.94)}}
 @media(max-width:820px){.main-nav{background:rgba(17,30,45,.98);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}}
+
+
+/* Cabeçalho totalmente transparente */
+.site-header{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom:0!important;box-shadow:none!important}
