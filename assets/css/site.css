@@ -468,3 +468,26 @@ body:has(.confirmation) .confirmation{padding-top:150px}
  .footer-links h3,.footer-contact h3{margin-bottom:4px!important}
  .footer-bottom{padding-top:6px!important;gap:4px!important}
 }
+
+
+/* Ajuste da altura e enquadramento do banner da página A Empresa */
+.company-hero-history{
+  min-height:450px!important;
+  background-size:cover!important;
+  background-position:center 43%!important;
+}
+.company-hero-history .company-hero-inner{
+  padding-top:125px!important;
+  padding-bottom:48px!important;
+}
+.company-hero-history h1{
+  max-width:850px;
+  font-size:clamp(36px,4.4vw,56px);
+  margin-bottom:16px;
+}
+.company-hero-history p{font-size:15px;max-width:600px}
+@media(max-width:620px){
+  .company-hero-history{min-height:390px!important}
+  .company-hero-history .company-hero-inner{padding-top:112px!important;padding-bottom:38px!important}
+  .company-hero-history h1{font-size:36px}
+}
