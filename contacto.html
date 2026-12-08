@@ -52,6 +52,7 @@
    status.hidden=false;
    form.reset();
   }catch(error){
+   if(window.turnstile)window.turnstile.reset();
    button.disabled=false;
    button.textContent='Tentar novamente';
    status.textContent=error.message||'Ocorreu um erro no envio. Verifique a ligação e tente novamente.';
