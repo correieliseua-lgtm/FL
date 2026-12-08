@@ -333,3 +333,9 @@ body.legal-modal-open{overflow:hidden}
 
 /* Cabeçalho totalmente transparente */
 .site-header{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom:0!important;box-shadow:none!important}
+
+
+/* Carrossel estendido até ao topo, por trás da navegação transparente */
+body:has(.hero-carousel) .site-header{position:absolute;top:0;left:0;right:0;width:100%;background:transparent!important;z-index:20}
+body:has(.hero-carousel) .hero-carousel{margin-top:0;min-height:680px}
+@media(max-width:620px){body:has(.hero-carousel) .hero-carousel{min-height:590px}}
