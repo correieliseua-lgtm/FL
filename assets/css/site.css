@@ -323,3 +323,9 @@ body.legal-modal-open{overflow:hidden}
 .footer-bottom>.footer-legal a:hover{color:#fff!important;text-decoration:underline!important}
 .footer-bottom>.footer-legal a+a:before{content:"·";display:inline-block;margin-right:10px;color:#8F9DA8}
 @media(max-width:620px){.footer-bottom{align-items:flex-start;flex-direction:column;gap:12px}.footer-bottom>.footer-legal{justify-content:flex-start}}
+
+
+/* Cabeçalho translúcido com efeito glass */
+.site-header{background:rgba(17,30,45,.68);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 8px 24px rgba(5,15,25,.10)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.site-header{background:rgba(17,30,45,.94)}}
+@media(max-width:820px){.main-nav{background:rgba(17,30,45,.98);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}}
