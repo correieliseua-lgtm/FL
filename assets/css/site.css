@@ -349,16 +349,12 @@ body:has(.page-hero) .page-hero{padding-top:150px}
 body:has(.company-hero) .company-hero-inner{padding-top:150px}
 
 /* Páginas sem banner: reservar espaço para a navegação sobreposta */
-body:has(.contact-layout) main>.section:first-child,
-body:has(.contact-layout) body>.section:first-of-type,
-body:has(.contact-layout) .contact-layout{padding-top:150px}
+body:has(.contact-layout) .section:has(.contact-layout){padding-top:150px}
 body:has(.confirmation) .confirmation{padding-top:150px}
 
 @media(max-width:620px){
   body:has(.page-hero) .page-hero{padding-top:145px}
   body:has(.company-hero) .company-hero-inner{padding-top:135px}
-  body:has(.contact-layout) main>.section:first-child,
-  body:has(.contact-layout) body>.section:first-of-type,
-  body:has(.contact-layout) .contact-layout{padding-top:135px}
+  body:has(.contact-layout) .section:has(.contact-layout){padding-top:135px}
   body:has(.confirmation) .confirmation{padding-top:135px}
 }
