@@ -491,3 +491,30 @@ body:has(.confirmation) .confirmation{padding-top:150px}
   .company-hero-history .company-hero-inner{padding-top:112px!important;padding-bottom:38px!important}
   .company-hero-history h1{font-size:36px}
 }
+
+
+/* Animações discretas de entrada para textos e imagens do conteúdo.
+   O cabeçalho e os banners/carrossel superiores ficam excluídos. */
+main .coriel-reveal{
+  opacity:0;
+  transform:translate3d(0,22px,0);
+  transition:opacity .7s cubic-bezier(.22,.61,.36,1),
+             transform .7s cubic-bezier(.22,.61,.36,1);
+  transition-delay:var(--reveal-delay,0ms);
+  will-change:opacity,transform;
+}
+main .coriel-reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
+main .coriel-reveal-image{
+  opacity:0;
+  transform:translate3d(0,16px,0) scale(.975);
+  transition:opacity .85s cubic-bezier(.22,.61,.36,1),
+             transform .85s cubic-bezier(.22,.61,.36,1);
+  transition-delay:var(--reveal-delay,0ms);
+  will-change:opacity,transform;
+}
+main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scale(1)}
+@media(prefers-reduced-motion:reduce){
+  main .coriel-reveal,main .coriel-reveal-image{
+    opacity:1;transform:none;transition:none;will-change:auto
+  }
+}
