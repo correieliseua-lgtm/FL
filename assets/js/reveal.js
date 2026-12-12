@@ -4,6 +4,10 @@
   const selector = selectors.join(',');
   const main = document.querySelector('main');
   if (!main) return;
+  document.querySelectorAll('header .reveal-on-scroll, header .reveal-hero').forEach(el => {
+    el.classList.remove('reveal-on-scroll', 'reveal-hero', 'is-revealed');
+    el.style.removeProperty('--reveal-delay');
+  });
   const elements = Array.from(main.querySelectorAll(selector)).filter((el, i, all) => all.indexOf(el) === i);
   if (reduceMotion || !('IntersectionObserver' in window)) return;
   elements.forEach(el => {
