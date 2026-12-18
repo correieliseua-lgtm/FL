@@ -518,3 +518,11 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
     opacity:1;transform:none;transition:none;will-change:auto
   }
 }
+
+
+/* Ícones profissionais dos contactos no rodapé */
+.footer-contact .footer-contact-item{display:flex!important;align-items:center;gap:10px;width:fit-content;max-width:100%;text-decoration:none}
+.footer-contact .footer-contact-icon{width:15px;height:15px;min-width:15px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.footer-contact .footer-contact-item span{display:inline!important;margin:0!important}
+.footer-contact .footer-location{cursor:default}
+@media(max-width:620px){.footer-contact .footer-contact-item{margin-left:auto;margin-right:auto}.footer-contact .footer-contact-icon{width:14px;height:14px;min-width:14px}}
