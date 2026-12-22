@@ -812,3 +812,27 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
     padding:12px 0 0!important;
   }
 }
+
+
+/* Identidade cromática CORIEL — aplicação uniforme em todas as páginas */
+:root{
+  --navy:#111E2D;
+  --navy-2:#1B2C3E;
+  --accent:#C48A45;
+  --accent-dark:#9E6930;
+  --paper:#F3F5F6;
+  --white:#FFFFFF;
+  --ink:#24313C;
+  --muted:#596773;
+  --line:#DDE2E6;
+}
+.site-header{background:var(--navy)!important}
+.site-footer{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 55%,var(--navy) 100%)!important}
+.hero,.page-hero,.company-process,.contact-details,.cta-panel,.stats-strip,.value-card{background-color:var(--navy)!important}
+.product-card,.form-panel,.intro-grid,.info-panel,.purpose-card,.company-area-card,.company-values-grid article{background-color:var(--white)}
+.section-head h2,.section-title,.intro-copy h2,.product-info h3,.form-panel h2,.info-panel h2{color:var(--navy)}
+.text-link,.quote-link span,.eyebrow,.breadcrumb,.company-kicker,.company-process .process-step>span{color:#E7BD84}
+.quote-link,.form-submit,.cta-action{background:var(--accent)}
+.quote-link:hover,.form-submit:hover,.cta-action:hover{background:var(--accent-dark)}
+.product-card,.form-panel,.info-panel,.company-area-card{border-color:var(--line)}
+body{background:var(--paper);color:var(--ink)}
