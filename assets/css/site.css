@@ -536,3 +536,15 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
  .footer-links a,.footer-contact a,.footer-contact span{font-size:10px!important}
  .footer-bottom,.footer-bottom>.footer-legal a{font-size:9px!important}
 }
+
+/* Rodapé: navegação centrada e contactos alinhados à direita */
+.footer-links{text-align:center!important}
+.footer-links h3,.footer-links a{display:block!important;text-align:center!important}
+.footer-contact{text-align:right!important}
+.footer-contact h3{text-align:right!important}
+.footer-contact .footer-contact-item{margin-left:auto!important;margin-right:0!important;justify-content:flex-end!important}
+@media(max-width:620px){
+ .footer-links{text-align:center!important}
+ .footer-contact{text-align:right!important}
+ .footer-contact .footer-contact-item{margin-left:auto!important;margin-right:0!important;justify-content:flex-end!important}
+}
