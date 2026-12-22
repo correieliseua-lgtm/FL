@@ -812,3 +812,18 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
     padding:12px 0 0!important;
   }
 }
+
+
+/* Homepage: imagem com recorte diagonal nas duas extremidades */
+.intro-image{
+  overflow:hidden;
+  clip-path:polygon(9% 0,100% 0,91% 100%,0 100%);
+}
+.intro-image::before{display:none!important}
+.intro-image img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){
+  .intro-image{clip-path:polygon(6% 0,100% 0,94% 100%,0 100%)}
+}
+@media(max-width:620px){
+  .intro-image{clip-path:polygon(5% 0,100% 0,95% 100%,0 100%)}
+}
