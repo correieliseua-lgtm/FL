@@ -548,3 +548,30 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
  .footer-contact{text-align:right!important}
  .footer-contact .footer-contact-item{margin-left:auto!important;margin-right:0!important;justify-content:flex-end!important}
 }
+
+
+/* Rodapé CORIEL: horário junto à marca e localização ao lado dos contactos */
+.footer-main{grid-template-columns:1fr .65fr 1.55fr!important;gap:28px!important;align-items:center!important}
+.footer-identity{display:flex;flex-direction:column;align-items:flex-start!important;text-align:left!important;gap:10px}
+.footer-identity .footer-hours{margin-top:8px}
+.footer-hours h3,.footer-location-col h3{font:800 11px 'Helvetica Neue',sans-serif!important;letter-spacing:1px!important;color:#fff!important;margin-bottom:6px!important}
+.footer-hours p,.footer-location-col p{font:400 11px/1.45 'Helvetica Neue',Helvetica,Arial,sans-serif!important;color:#C7D0D8!important;margin:0 0 3px!important}
+.footer-details{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.footer-details .footer-contact,.footer-location-col{border-left:1px solid rgba(255,255,255,.13);padding-left:18px;min-width:0}
+.footer-details .footer-contact h3,.footer-location-col h3{text-align:left!important}
+.footer-details .footer-contact .footer-contact-item{margin-left:0!important;margin-right:0!important;justify-content:flex-start!important}
+.footer-location-col p{overflow-wrap:anywhere}
+@media(max-width:900px){
+ .footer-main{grid-template-columns:1fr .7fr 1.5fr!important;gap:18px!important}
+ .footer-details{gap:12px}
+ .footer-details .footer-contact,.footer-location-col{padding-left:12px}
+}
+@media(max-width:620px){
+ .footer-main{grid-template-columns:1fr 1fr!important;gap:18px 12px!important;align-items:start!important}
+ .footer-identity{grid-column:1/-1;align-items:center!important;text-align:center!important}
+ .footer-identity .footer-hours{text-align:center}
+ .footer-details{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:12px}
+ .footer-details .footer-contact,.footer-location-col{border-left:0;border-top:1px solid rgba(255,255,255,.13);padding:10px 0 0;text-align:left!important}
+ .footer-details .footer-contact h3,.footer-location-col h3{text-align:left!important}
+ .footer-details .footer-contact .footer-contact-item{margin:0!important;justify-content:flex-start!important}
+}
