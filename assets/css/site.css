@@ -707,3 +707,13 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
  .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important}
  .footer-main>.footer-identity{grid-column:1/-1!important}
 }
+
+/* Ligação para localização no mapa no rodapé */
+.footer-map-link{
+ color:#C7D0D8!important;
+ font:400 11px/1.5 'Helvetica Neue',Helvetica,Arial,sans-serif!important;
+ text-decoration:underline;
+ text-underline-offset:3px;
+ transition:color .2s ease;
+}
+.footer-map-link:hover{color:#fff!important}
