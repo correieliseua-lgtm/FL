@@ -525,3 +525,14 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
 .footer-contact .footer-contact-item span{display:inline!important;margin:0!important}
 .footer-contact .footer-location{cursor:default}
 @media(max-width:620px){.footer-contact .footer-contact-item{margin-left:auto;margin-right:auto}.footer-contact .footer-contact-icon{width:14px;height:14px;min-width:14px}}
+
+/* Rodapé: reduzir a tipografia sem alterar o logótipo, nome e slogan */
+.footer-links h3,.footer-contact h3{font-size:11px!important;letter-spacing:1px!important;margin-bottom:8px!important}
+.footer-links a,.footer-contact a,.footer-contact span{font-size:11px!important;line-height:1.45!important;margin-bottom:4px!important}
+.footer-bottom{font-size:9px!important;line-height:1.4!important}
+.footer-bottom>.footer-legal a{font-size:9px!important}
+@media(max-width:620px){
+ .footer-links h3,.footer-contact h3{font-size:10px!important}
+ .footer-links a,.footer-contact a,.footer-contact span{font-size:10px!important}
+ .footer-bottom,.footer-bottom>.footer-legal a{font-size:9px!important}
+}
