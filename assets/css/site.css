@@ -688,3 +688,22 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
  }
  .footer-main>.footer-contact{justify-self:start!important;width:max-content;max-width:100%}
 }
+
+/* Rodapé sem navegação: quatro colunas, primeira mais larga */
+.footer-main{
+ grid-template-columns:2fr repeat(3,minmax(0,1fr))!important;
+}
+.footer-main>.footer-identity,
+.footer-main>.footer-hours,
+.footer-main>.footer-location-col,
+.footer-main>.footer-contact{
+ min-width:0!important;
+}
+@media(max-width:900px){
+ .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .footer-main>.footer-identity{grid-column:auto!important}
+}
+@media(max-width:620px){
+ .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .footer-main>.footer-identity{grid-column:1/-1!important}
+}
