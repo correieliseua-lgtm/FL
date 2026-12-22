@@ -836,3 +836,16 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
 .quote-link:hover,.form-submit:hover,.cta-action:hover{background:var(--accent-dark)}
 .product-card,.form-panel,.info-panel,.company-area-card{border-color:var(--line)}
 body{background:var(--paper);color:var(--ink)}
+
+
+/* Cinza institucional mais visível, substitui os fundos quase brancos */
+:root{
+  --paper:#D5DADF;
+  --white:#E1E5E8;
+  --line:#C5CDD4;
+}
+body{background:#D5DADF!important}
+.intro-grid,.product-card,.info-panel,.form-panel,.purpose-card,
+.company-area-card,.company-values-grid article{background-color:#E1E5E8!important}
+.company-purpose{background:#D5DADF!important}
+.product-photo{background:#C9D0D6!important}
