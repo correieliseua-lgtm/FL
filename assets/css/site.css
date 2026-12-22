@@ -650,3 +650,41 @@ main .coriel-reveal-image.is-visible{opacity:1;transform:translate3d(0,0,0) scal
  .footer-main>.footer-links,.footer-main>.footer-contact{text-align:left!important}
  .footer-main>.footer-contact .footer-contact-item{margin:0 0 7px!important}
 }
+
+/* Alinhamento interno das colunas do rodapé */
+.footer-main>.footer-identity,
+.footer-main>.footer-hours,
+.footer-main>.footer-location-col{
+ text-align:center!important;
+ justify-self:center!important;
+ align-items:center!important;
+}
+.footer-main>.footer-identity .footer-logo-link{
+ justify-content:center!important;
+}
+.footer-main>.footer-hours,
+.footer-main>.footer-location-col{
+ width:100%;
+}
+.footer-main>.footer-contact{
+ justify-self:center!important;
+ width:max-content;
+ max-width:100%;
+ text-align:left!important;
+}
+.footer-main>.footer-contact h3{
+ text-align:left!important;
+}
+.footer-main>.footer-contact .footer-contact-item{
+ justify-content:flex-start!important;
+ margin-left:0!important;
+ margin-right:0!important;
+}
+@media(max-width:620px){
+ .footer-main>.footer-identity{align-items:flex-start!important;text-align:left!important}
+ .footer-main>.footer-identity .footer-logo-link{justify-content:flex-start!important}
+ .footer-main>.footer-hours,.footer-main>.footer-location-col{
+  text-align:center!important;align-items:center!important;
+ }
+ .footer-main>.footer-contact{justify-self:start!important;width:max-content;max-width:100%}
+}
